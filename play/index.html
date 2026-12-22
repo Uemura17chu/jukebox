@@ -29,4 +29,25 @@ el('repeat').onclick=()=>{mode=(mode+1)%(single?2:3);audio.loop=mode===1;el('rep
 el('count').textContent='';document.querySelector('header h1').textContent='Music Player';if(single){if(singleIndex>=0){select(singleIndex,false);document.querySelector('header h1').textContent='Music Player';}else{el('player').hidden=true;el('closed').hidden=false;el('closed').textContent='曲が見つかりませんでした。';}}else if(tracks.length){select(0,false);render()}else{el('status').textContent='曲の準備中です。'}
 })();
 }
+</script><script>
+/* 12/23 上村先生：交換所から開いたときは「交換所にもどる」、学級通信から開いたときは「学級通信にもどる」ボタン。
+   ・交換所：単語トラベルの交換所が、この1曲ページを全画面の枠（iframe）で ?s=…&from=koukan として開く。ボタンは再生画面の×と同じ（止めて、交換所に閉じる合図を送る）。
+   ・学級通信：前のページ（referrer）が同じサイトの /gakkyu-tsushin/ のとき、または ?from=tsushin のとき。もどる先は同じサイトの /gakkyu-tsushin/ の中だけ（ほかのサイトには行かない）。
+   ・どちらでもないとき（URLを直接開いた など）は、ボタンを出さない。全曲の一覧へのボタンは、どの場合も出さない。 */
+(function(){
+  var q=new URLSearchParams(location.search),from=q.get('from'),inFrame=window.parent!==window,ref=null;
+  try{var r=new URL(document.referrer);if(r.origin===location.origin&&/^\/gakkyu-tsushin\//.test(r.pathname))ref=r;}catch(e){}
+  var kind=inFrame&&from==='koukan'?'koukan':(!inFrame&&(ref||from==='tsushin'))?'tsushin':'';
+  if(!kind)return;
+  var b=document.createElement('button');b.type='button';b.id='backBtn';
+  b.textContent=kind==='koukan'?'← 交換所にもどる':'← 学級通信にもどる';
+  b.style.cssText='position:fixed;left:max(12px,env(safe-area-inset-left));top:max(12px,env(safe-area-inset-top));z-index:30;border:1px solid #ffffff55;border-radius:999px;background:#ffc76a;color:#2a1a00;font:800 1rem system-ui,-apple-system,"Hiragino Sans",sans-serif;padding:10px 16px;cursor:pointer;box-shadow:0 4px 14px #0006';
+  b.onclick=function(){
+    if(kind==='koukan'){var c=document.getElementById('closePlayer');if(c)c.click();return;}
+    try{document.getElementById('audio').pause();}catch(e){}
+    if(ref&&history.length>1){history.back();return;}
+    location.href=ref?ref.pathname+ref.search+ref.hash:'/gakkyu-tsushin/';
+  };
+  document.body.appendChild(b);document.body.style.paddingTop='52px';
+})();
 </script></body></html>
