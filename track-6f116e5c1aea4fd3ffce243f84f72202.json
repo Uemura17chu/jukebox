@@ -1,1 +1,11 @@
-{"track":{"id":"song19","title":"ほどける夜","file":"https://uemura17chu.github.io/Tango-test/tango_travel/rewards/music/audio/quiet-night.mp3","cover":"https://uemura17chu.github.io/Tango-test/tango_travel/rewards/music/art/quiet-night.webp","instrumental":false,"seconds":212},"lyrics":""}
+{
+  "track": {
+    "id": "song19",
+    "title": "ほどける夜",
+    "file": "https://uemura17chu.github.io/Tango-test/tango_travel/rewards/music/audio/quiet-night.mp3",
+    "cover": "https://uemura17chu.github.io/Tango-test/tango_travel/rewards/music/art/quiet-night.webp",
+    "instrumental": false,
+    "seconds": 212
+  },
+  "lyrics": "机のすみに　今日が残る\n冷めたお茶を　ひとくち飲む\n言えなかった　ひとことが\n夜の窓に　ほどけてゆく\n\nもう　急がなくていい\n息をひとつ　夜にあずけて\n泣けるなら　そのままで\n小さな灯りは　ここにある\n\n遠い家の　窓がひとつ\nまだ誰かを　待っている\nうまく笑えなかった日も\nここまで来た　足音がする\n\nもう　急がなくていい\n息をひとつ　夜にあずけて\n泣けるなら　そのままで\n小さな灯りは　ここにある\n\n今日は　ここまで\nおやすみ　今日のわたし"
+}

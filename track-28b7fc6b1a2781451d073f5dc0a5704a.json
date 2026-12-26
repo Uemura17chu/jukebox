@@ -1,1 +1,11 @@
-{"track":{"id":"song18","title":"窓をひらく朝","file":"https://xword-lab.github.io/eiken-trainer/music/morning-window.mp3","cover":"https://xword-lab.github.io/eiken-trainer/music/morning-window.webp","instrumental":false,"seconds":249},"lyrics":""}
+{
+  "track": {
+    "id": "song18",
+    "title": "窓をひらく朝",
+    "file": "https://xword-lab.github.io/eiken-trainer/music/morning-window.mp3",
+    "cover": "https://xword-lab.github.io/eiken-trainer/music/morning-window.webp",
+    "instrumental": false,
+    "seconds": 249
+  },
+  "lyrics": "カーテンのすきまに　朝がいる\n鳥の声が　風にほどける\nもう少しだけ　空を見て\nわたしの速さで　起き上がる\n\nおはよう　今日の光\n足もとから　力がめぐる\nあわてなくていい　ひと息ついて\n小さな一歩が　朝をひらく\n\n窓をひらこう　風をいれよう\n今日のわたしが　ここから歩く\n\n窓をひらこう　風をいれよう\n今日のわたしが　ここから歩く\n\n朝の光　この手の中\n小さな一歩を　重ねていこう"
+}
